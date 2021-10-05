@@ -29,7 +29,12 @@
     <tr>
         <td><code>-t</code> <code>--token</code></td>
         <td><em>[boolean] [optional]</em></td>
-        <td>Asks for your GitHub PAT through stdin<br>The token must have <code>repo</code>, <code>read:org</code>, and <code>user</code> scopes</td>
+        <td>Asks for your GitHub PAT through stdin<br>The token must have <code>repo</code>, <code>read:org</code>, <code>read:user</code>, and <code>user:email</code> scopes</td>
+    </tr>
+    <tr>
+        <td><code>--ci</code></td>
+        <td><em>[boolean] [optional]</em></td>
+        <td>Continuous Integration mode<br>Disables writing to and reading of config dir<br>Requires <code>--config</code><br>Disables <code>--token</code> <code>--first-run</code></td>
     </tr>
     <tr>
         <td><code>--no-color</code> <code>--nocolor</code></td>
@@ -48,3 +53,4 @@
     </tr>
 </table>
 
+### config.mjs
