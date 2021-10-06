@@ -53,6 +53,8 @@
     </tr>
 </table>
 
+<br><br>
+
 ## config.mjs
 
 This file contains all customizable options. It must export `template` and `templateDeafult` functions.
