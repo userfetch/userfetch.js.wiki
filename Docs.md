@@ -59,6 +59,8 @@ pls blank line
 
 ## config.mjs
 
+## config.mjs
+
 This file contains all customizable options. It must export `template` and `templateDeafult` functions.
 
 `symbols`, `colors`, `meta`, and `terminal` are optional.
