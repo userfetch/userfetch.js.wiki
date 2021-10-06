@@ -1,4 +1,4 @@
-### CLI
+## CLI
 
 <table border="0" align="left">
     <tr>
@@ -53,7 +53,7 @@
     </tr>
 </table>
 
-### config.mjs
+## config.mjs
 
 This file contains all customizable options. It must export `template` and `templateDeafult` functions.
 
