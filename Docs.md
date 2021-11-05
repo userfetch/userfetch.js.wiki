@@ -1,5 +1,3 @@
-# Docs
-
 ## CLI
 
 <table>
