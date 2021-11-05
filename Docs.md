@@ -1,6 +1,13 @@
+# Docs
+
 ## CLI
 
-<table border="0" align="left">
+<table>
+    <tr>
+      <th>Flag</th>
+      <th>Type</th>
+      <th>Description</th>
+    </tr>
     <tr>
         <td><code>-h</code> <code>--help</code></td>
         <td><em>[boolean] [optional]</em></td>
@@ -53,13 +60,7 @@
     </tr>
 </table>
 
-## 
 
-```
-pls blank line
-```
-
-## 
 
 ## config.mjs
 
@@ -79,7 +80,7 @@ Available functions inside the template function (first argument)
 
 
 
-##### ascii(import.meta.url, "./path/to/ascii.art")
+#### ascii(import.meta.url, "./path/to/ascii.art")
 
 Draw the ascii art from file. The path is relative to this config file
 
@@ -89,7 +90,7 @@ ascii(imports.meta.url, "./path/to/ascii-art")
 
 
 
-##### title(string)
+#### title(string)
 
 Displays the string in bold, primary color
 
@@ -99,7 +100,7 @@ title("Your Username ...")
 
 
 
-##### underline()
+#### underline()
 
 Underlines the previous line
 
@@ -109,7 +110,7 @@ underline()
 
 
 
-##### info(string, string)
+#### info(string, string)
 
 Display a key-value pair
 
@@ -119,7 +120,7 @@ info("Twitter", "@whatever")
 
 
 
-##### list(string, string[])
+#### list(string, string[])
 
 Display an unordered list
 
@@ -129,7 +130,7 @@ list("Languages", ["JavaScript", "Python"])
 
 
 
-##### text(string)
+#### text(string)
 
 Insert plain text
 
@@ -139,7 +140,7 @@ text("Elit enim officia veniam minim ullamco aute culpa qui esse occaecat Lorem 
 
 
 
-##### bar(string, number)
+#### bar(string, number)
 
 > not yet implemented
 
@@ -149,7 +150,7 @@ bar("idk", 85)
 
 
 
-##### blank()
+#### blank()
 
 Insert a blank line
 
@@ -159,7 +160,7 @@ blank()
 
 
 
-##### raw(string)
+#### raw(string)
 
 Use Chalk`s tagged template syntax to colorize the output
 
@@ -169,7 +170,7 @@ raw("Hello {green World}!")
 
 
 
-##### left()
+#### left()
 
 Switch to the left column
 
@@ -179,7 +180,7 @@ left()
 
 
 
-##### right()
+#### right()
 
 Switch to the right column
 
@@ -202,19 +203,19 @@ The second argument to the template function. To see the complete list run `user
 ### colors
 
 This is an optional export. It can have `primary`, `secondary`, `tertiary`, `alternate` keys. The possible color values are `"black"`, `"red"`, `"green"`, `"yellow"`, `"blue"`, `"magenta"`, `"cyan"`, `"white"`, `"blackBright"`, `"redBright"`, `"greenBright"`, `"yellowBright"`, `"blueBright"`, `"magentaBright"`, `"cyanBright"`, `"whiteBright"`
-##### primary
+#### primary
 
 Used in titles and info key
 
-##### secondary
+#### secondary
 
 Used in text, list text, info value
 
-##### tertiary
+#### tertiary
 
 Used to color symbols like bullets and underline
 
-##### alternate
+#### alternate
 
 Used to color the ascii art
 
@@ -224,9 +225,9 @@ Used to color the ascii art
 
 ### symbols
 
-##### underline
-##### infoSeparator
-##### listMarker
+#### underline
+#### infoSeparator
+#### listMarker
 
 
 
@@ -238,10 +239,10 @@ This is an optional export. These color values will be used to colorize the SVG 
 
 > not yet implemented
 
-##### background
+#### background
 
 background color of the terminal
 
-##### black / red / green / yellow / blue / magenta / cyan / white
+#### black / red / green / yellow / blue / magenta / cyan / white
 
-##### blackBright / redBright / greenBright / yellowBright / blueBright / magentaBright / cyanBright / whiteBright
+#### blackBright / redBright / greenBright / yellowBright / blueBright / magentaBright / cyanBright / whiteBright
